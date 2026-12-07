@@ -4,9 +4,9 @@
 
 A pitch, two goals, two teams of five (SOLARIS vs NOCTURNE), a match clock with halves, a scoreboard, AI opponents with pressing keepers, pass/shoot with a power meter, mouse aiming, synthesized stadium sound — one complete match that ends at FULL TIME.
 
-[![Enter on make.fun](https://img.shields.io/badge/enter-make.fun-8B5CF6)](https://make.fun/bounty/best-soccer-game-20261207-1600)
-[![Ledger](https://img.shields.io/badge/ledger-make.fun-111111)](https://make.fun/bounty/best-soccer-game-20261207-1600)
-[![Rules](https://img.shields.io/badge/rules-make.fun-555555)](https://make.fun/bounty/best-soccer-game-20261207-1600)
+[![make.fun · best-soccer-game-20261207-1600](https://make.fun/badge/best-soccer-game-20261207-1600.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600)
+[![rank](https://make.fun/badge/best-soccer-game-20261207-1600/juzoo-noob/best-soccer-game/rank.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600/leaderboard)
+[![reward](https://make.fun/badge/best-soccer-game-20261207-1600/juzoo-noob/best-soccer-game/reward.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600)
 
 ## Play
 
